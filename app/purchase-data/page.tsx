@@ -334,7 +334,7 @@ export default function PurchaseDataPage() {
             <h3 className="text-lg font-bold mt-8 mb-2">Data Field Explanations</h3>
             <ul className="space-y-4">
               <li><strong>Basic Info</strong> - company name, website link, city, state, country, general email, unique location ID number, description of business and business-type notations for sortability.</li>
-              <li><strong>General Emails</strong> - info@companyname.com or similar.</li>
+              <li><strong>General Emails</strong> - siphbiolabchip@info.com or similar.</li>
               <li><strong>Direct Email/s</strong> - first name, last name, job title, direct email address (We only track these for companies with a U.S. headquarters and we do not track any Direct Email/s for companies with 5000+ employees)</li>
               <li><strong>Ownership</strong> - public or private, ticker/exchange and recent funding info</li>
               <li><strong>Therapeutic Areas</strong> - for drug products only, we list the categories their targeted indications fall under. Full category list shown on our pipeline page.</li>

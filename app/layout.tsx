@@ -7,7 +7,9 @@ import { ThemeProvider } from '@/components/theme-provider';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'BioPharmGuy - Premier Resource for Worldwide Biotech Company Data',
+  icons: {"icon":"/siphbiolabchip.png"},
+
+  title: "siphbiolabchip",
   description: 'Comprehensive biotech company directory with 14,000+ companies. Access decision maker contacts, drug pipelines, funding information, and more.',
   openGraph: {
     images: [
